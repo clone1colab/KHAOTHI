@@ -1,0 +1,6 @@
+{
+  "name": "Tra cứu Điểm thi",
+  "description": "Hệ thống tra cứu kết quả thi nhanh chóng, trực quan và hiển thị bảng phân tích thống kê điểm số hiện đại.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
